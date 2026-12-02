@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c110b">
+<meta name="description" content="Verkaufshelfer – Fotos und Infos erfassen und mit einem Tipp an Avo schicken.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Verkaufshelfer">
+<title>Verkaufshelfer</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand"><img src="icons/icon-192.png" alt="" width="30" height="30"><span>Verkaufshelfer</span></div>
+    <span class="pill" id="netPill" hidden>Offline</span>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <nav class="tabbar" id="tabbar">
+    <button data-nav="list"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v3H3V6a1 1 0 0 1 1-1Zm-1 6h18v7a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-7Zm4 2v2h6v-2H7Z"/></svg><span>Artikel</span></button>
+    <button data-nav="new" class="nav-main" aria-label="Neuer Artikel"><span class="plus"><svg viewBox="0 0 24 24"><path d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z"/></svg></span><span>Neu</span></button>
+    <button data-nav="info"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 15h-2v-6h2v6Zm0-8h-2V7h2v2Z"/></svg><span>Info</span></button>
+  </nav>
+  <div id="sheetWrap" hidden><div class="backdrop" data-action="closeSheet"></div><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+  <div id="lightbox" hidden></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
